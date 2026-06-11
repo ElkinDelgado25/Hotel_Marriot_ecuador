@@ -1,0 +1,123 @@
+.listings-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.property-card {
+  overflow: hidden;
+  border-radius: var(--radius-xl);
+  transition: transform 220ms ease, box-shadow 220ms ease, border-color 220ms ease;
+}
+
+.property-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(15, 118, 110, 0.28);
+  box-shadow: 0 30px 76px rgba(12, 38, 36, 0.2);
+}
+
+.property-media {
+  position: relative;
+  height: 270px;
+  overflow: hidden;
+}
+
+.property-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 600ms ease;
+}
+
+.property-card:hover .property-media img {
+  transform: scale(1.05);
+}
+
+.property-badge {
+  position: absolute;
+  left: 16px;
+  top: 16px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 12px 7px;
+  color: #132826;
+  background: rgba(255, 250, 241, 0.86);
+  border: 1px solid rgba(255, 255, 255, 0.78);
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 800;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.property-content {
+  padding: 22px;
+}
+
+.property-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 14px;
+}
+
+.property-content h3 {
+  font-size: 1.34rem;
+  letter-spacing: -0.035em;
+}
+
+.property-location {
+  margin-top: 8px;
+  color: var(--muted);
+  line-height: 1.45;
+}
+
+.property-price {
+  white-space: nowrap;
+  color: var(--teal);
+  font-size: 1.12rem;
+  font-weight: 800;
+}
+
+.specs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 18px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.specs li {
+  padding: 9px 11px 7px;
+  color: #38534f;
+  background: rgba(255, 255, 255, 0.58);
+  border: 1px solid rgba(18, 57, 54, 0.09);
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+@media (max-width: 1040px) {
+  .listings-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .listings-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .property-top {
+    display: grid;
+  }
+
+  .property-price {
+    white-space: normal;
+  }
+}

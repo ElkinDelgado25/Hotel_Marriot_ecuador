@@ -1,0 +1,95 @@
+.social-proof {
+  display: grid;
+  grid-template-columns: 0.92fr 1.08fr;
+  gap: 22px;
+  align-items: stretch;
+}
+
+.proof-panel {
+  padding: 30px;
+  border-radius: var(--radius-xl);
+}
+
+.proof-panel h2 {
+  font-size: clamp(2rem, 4vw, 3.8rem);
+}
+
+.proof-panel p {
+  color: var(--muted);
+  font-size: 1.08rem;
+  line-height: 1.7;
+}
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 24px;
+}
+
+.metric {
+  padding: 20px;
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.58);
+  border: 1px solid rgba(18, 57, 54, 0.1);
+}
+
+.metric strong {
+  display: block;
+  font-family: "Cinzel", serif;
+  font-size: 2rem;
+  color: var(--deep);
+}
+
+.metric span {
+  color: var(--muted);
+  line-height: 1.45;
+}
+
+.quote-card {
+  display: grid;
+  align-content: space-between;
+  min-height: 100%;
+  padding: 34px;
+  color: #f9fbf7;
+  background:
+    linear-gradient(135deg, rgba(13, 37, 36, 0.94), rgba(15, 118, 110, 0.86)),
+    url("https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1300&q=80")
+      center/cover;
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow);
+}
+
+.quote-card blockquote {
+  margin: 0;
+  font-family: "Cinzel", serif;
+  font-size: clamp(1.6rem, 3vw, 3rem);
+  line-height: 1.14;
+  letter-spacing: -0.04em;
+}
+
+.quote-card footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: space-between;
+  margin-top: 34px;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+@media (max-width: 1040px) {
+  .social-proof {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 760px) {
+  .metrics-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .proof-panel,
+  .quote-card {
+    padding: 24px;
+  }
+}
